@@ -1,0 +1,9 @@
+{
+  "/page": "app/page.js",
+  "/insurer/page": "app/insurer/page.js",
+  "/claim/page": "app/claim/page.js",
+  "/insurer/claims/[id]/page": "app/insurer/claims/[id]/page.js",
+  "/claim/[id]/collection/page": "app/claim/[id]/collection/page.js",
+  "/claim/new/page": "app/claim/new/page.js",
+  "/claim/[id]/review/page": "app/claim/[id]/review/page.js"
+}
